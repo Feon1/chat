@@ -246,7 +246,8 @@ PRIORITY_KEYWORDS = [
 ]
 PRIORITY_SOURCES = [
     "Обитель+Голем.pdf",
-    "realisti-ru.pdf",
+    "dnevnik.docx",
+    "realisti-ru.pdf"
 ]
 
 
